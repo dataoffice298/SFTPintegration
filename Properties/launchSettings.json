@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Hexagon_BankSFTP_IntegrationFunctionAPP": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7259",
+      "launchBrowser": false
+    }
+  }
+}
